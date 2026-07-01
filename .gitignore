@@ -1,0 +1,5 @@
+node_modules/
+package-lock.json
+capture-screenshots.mjs
+verify-site.mjs
+screenshot-*.png

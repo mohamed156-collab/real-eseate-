@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#14110f" />
+
+  <title>AURÉLIA — Private Real Estate | Luxury Property & Investment in Dubai</title>
+  <meta name="description" content="AURÉLIA is a boutique luxury real estate house curating the finest villas, penthouses and investment opportunities across Dubai, Abu Dhabi and Saudi Arabia. Discretion, expertise and exceptional returns." />
+  <meta name="keywords" content="luxury real estate Dubai, Dubai villas, penthouses, real estate investment UAE, Saudi Arabia property, premium apartments, off-plan Dubai" />
+  <meta name="author" content="AURÉLIA Private Real Estate" />
+  <link rel="canonical" href="https://aurelia-estates.com/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AURÉLIA — Private Real Estate" />
+  <meta property="og:description" content="Curating the finest luxury property and investment opportunities across Dubai, Abu Dhabi and Saudi Arabia." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314110f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' fill='%23c9a45c' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Inter + Sora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "AURÉLIA Private Real Estate",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80",
+    "description": "Boutique luxury real estate house in Dubai specialising in villas, penthouses and premium investment opportunities.",
+    "areaServed": ["Dubai", "Abu Dhabi", "Riyadh", "Saudi Arabia"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Level 42, Gate Village",
+      "addressLocality": "DIFC, Dubai",
+      "addressCountry": "AE"
+    },
+    "telephone": "+971 4 000 0000"
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="brand" aria-label="AURÉLIA home">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span class="brand__text">AURÉLIA<span class="brand__sub">PRIVATE REAL ESTATE</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#invest">Investment</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--ghost">Book a Consultation</a>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Mobile">
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#invest">Investment</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn--gold">Book a Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=80"
+          alt=""
+          fetchpriority="high"
+          class="hero__img" />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow reveal">Dubai · Abu Dhabi · Riyadh</p>
+        <h1 class="hero__title reveal">
+          Where the world's most<br />
+          <em>discerning</em> invest in home.
+        </h1>
+        <p class="hero__lead reveal">
+          A private real estate house curating landmark villas, sky-high penthouses
+          and generational investment opportunities across the Gulf's finest addresses.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#properties" class="btn btn--gold btn--lg">Explore Properties</a>
+          <a href="#contact" class="btn btn--outline-light btn--lg">
+            <span>Speak with an Advisor</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <dl class="hero__stats reveal">
+          <div><dt>AED 4.2B+</dt><dd>Property placed</dd></div>
+          <div><dt>320+</dt><dd>Private clients</dd></div>
+          <div><dt>18 yrs</dt><dd>On the ground</dd></div>
+        </dl>
+      </div>
+
+      <a href="#trusted" class="hero__scroll" aria-label="Scroll to next section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ TRUSTED BY ============ -->
+    <section class="trusted" id="trusted" aria-label="Trusted by leading developers">
+      <div class="container">
+        <p class="trusted__label reveal">Trusted by the region's most respected developers &amp; partners</p>
+        <div class="trusted__logos reveal">
+          <span class="logo-item">EMAAR</span>
+          <span class="logo-item">DAMAC</span>
+          <span class="logo-item">NAKHEEL</span>
+          <span class="logo-item">ALDAR</span>
+          <span class="logo-item">SOBHA</span>
+          <span class="logo-item">MERAAS</span>
+          <span class="logo-item">ROSHN</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PROPERTIES ============ -->
+    <section class="section properties" id="properties">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">Featured Portfolio</p>
+          <h2 class="section__title reveal">A curated collection of<br />extraordinary residences</h2>
+          <p class="section__intro reveal">Each property is hand-selected and personally inspected by our advisory team. Every address below is available exclusively through AURÉLIA.</p>
+        </header>
+
+        <div class="properties__grid">
+          <!-- Card 1 -->
+          <article class="prop-card reveal">
+            <div class="prop-card__media">
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1000&q=80" alt="Contemporary waterfront villa with infinity pool at dusk" loading="lazy" />
+              <span class="prop-card__badge">New</span>
+              <button class="prop-card__save" aria-label="Save property">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4.5 5.2 4.5c2 0 3.3 1.2 4 2.3.7-1.1 2-2.3 4-2.3C16.4 4.5 18 8 16.4 11.7 14.5 15.4 12 21 12 21z" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="prop-card__body">
+              <div class="prop-card__loc">Palm Jumeirah, Dubai</div>
+              <h3 class="prop-card__title">Signature Frond Villa</h3>
+              <div class="prop-card__specs">
+                <span>6 Beds</span><span>8 Baths</span><span>12,400 sq ft</span>
+              </div>
+              <div class="prop-card__foot">
+                <span class="prop-card__price">AED 95,000,000</span>
+                <a href="#contact" class="prop-card__link">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="prop-card reveal">
+            <div class="prop-card__media">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Minimalist luxury penthouse living room with skyline views" loading="lazy" />
+              <button class="prop-card__save" aria-label="Save property">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4.5 5.2 4.5c2 0 3.3 1.2 4 2.3.7-1.1 2-2.3 4-2.3C16.4 4.5 18 8 16.4 11.7 14.5 15.4 12 21 12 21z" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="prop-card__body">
+              <div class="prop-card__loc">Downtown, Dubai</div>
+              <h3 class="prop-card__title">Opera District Penthouse</h3>
+              <div class="prop-card__specs">
+                <span>4 Beds</span><span>5 Baths</span><span>7,850 sq ft</span>
+              </div>
+              <div class="prop-card__foot">
+                <span class="prop-card__price">AED 58,000,000</span>
+                <a href="#contact" class="prop-card__link">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="prop-card reveal">
+            <div class="prop-card__media">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80" alt="Modern desert villa with clean architectural lines" loading="lazy" />
+              <span class="prop-card__badge">Off-Plan</span>
+              <button class="prop-card__save" aria-label="Save property">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4.5 5.2 4.5c2 0 3.3 1.2 4 2.3.7-1.1 2-2.3 4-2.3C16.4 4.5 18 8 16.4 11.7 14.5 15.4 12 21 12 21z" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="prop-card__body">
+              <div class="prop-card__loc">Diriyah, Riyadh</div>
+              <h3 class="prop-card__title">Wadi Estate Residence</h3>
+              <div class="prop-card__specs">
+                <span>5 Beds</span><span>6 Baths</span><span>10,200 sq ft</span>
+              </div>
+              <div class="prop-card__foot">
+                <span class="prop-card__price">SAR 42,000,000</span>
+                <a href="#contact" class="prop-card__link">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="prop-card reveal">
+            <div class="prop-card__media">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="Bright designer apartment interior with warm neutral tones" loading="lazy" />
+              <button class="prop-card__save" aria-label="Save property">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4.5 5.2 4.5c2 0 3.3 1.2 4 2.3.7-1.1 2-2.3 4-2.3C16.4 4.5 18 8 16.4 11.7 14.5 15.4 12 21 12 21z" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="prop-card__body">
+              <div class="prop-card__loc">Saadiyat Island, Abu Dhabi</div>
+              <h3 class="prop-card__title">Beachfront Garden Home</h3>
+              <div class="prop-card__specs">
+                <span>4 Beds</span><span>4 Baths</span><span>6,300 sq ft</span>
+              </div>
+              <div class="prop-card__foot">
+                <span class="prop-card__price">AED 34,500,000</span>
+                <a href="#contact" class="prop-card__link">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="prop-card reveal">
+            <div class="prop-card__media">
+              <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=80" alt="Luxury villa exterior with landscaped garden and pool" loading="lazy" />
+              <span class="prop-card__badge">Exclusive</span>
+              <button class="prop-card__save" aria-label="Save property">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4.5 5.2 4.5c2 0 3.3 1.2 4 2.3.7-1.1 2-2.3 4-2.3C16.4 4.5 18 8 16.4 11.7 14.5 15.4 12 21 12 21z" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="prop-card__body">
+              <div class="prop-card__loc">Emirates Hills, Dubai</div>
+              <h3 class="prop-card__title">Golf Vista Mansion</h3>
+              <div class="prop-card__specs">
+                <span>7 Beds</span><span>9 Baths</span><span>18,000 sq ft</span>
+              </div>
+              <div class="prop-card__foot">
+                <span class="prop-card__price">AED 140,000,000</span>
+                <a href="#contact" class="prop-card__link">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="prop-card reveal">
+            <div class="prop-card__media">
+              <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1000&q=80" alt="Sleek modern home with glass façade at twilight" loading="lazy" />
+              <button class="prop-card__save" aria-label="Save property">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7.5-4.6-10-9.3C.4 8 2 4.5 5.2 4.5c2 0 3.3 1.2 4 2.3.7-1.1 2-2.3 4-2.3C16.4 4.5 18 8 16.4 11.7 14.5 15.4 12 21 12 21z" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="prop-card__body">
+              <div class="prop-card__loc">Jumeirah Bay, Dubai</div>
+              <h3 class="prop-card__title">Island Contemporary</h3>
+              <div class="prop-card__specs">
+                <span>5 Beds</span><span>6 Baths</span><span>9,100 sq ft</span>
+              </div>
+              <div class="prop-card__foot">
+                <span class="prop-card__price">AED 72,000,000</span>
+                <a href="#contact" class="prop-card__link">Enquire <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="properties__cta reveal">
+          <a href="#contact" class="btn btn--dark btn--lg">Request the full private portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="section why" id="why">
+      <div class="container why__inner">
+        <div class="why__intro">
+          <p class="eyebrow reveal">Why AURÉLIA</p>
+          <h2 class="section__title reveal">A different standard of<br />representation</h2>
+          <p class="section__intro reveal">We work with a deliberately small number of clients so that every mandate receives the discretion, diligence and negotiating power it deserves.</p>
+          <a href="#about" class="btn btn--dark reveal">Learn more about us</a>
+        </div>
+
+        <div class="why__grid">
+          <article class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l7 4v6c0 5-3.4 8.5-7 10-3.6-1.5-7-5-7-10V6l7-4z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Absolute discretion</h3>
+            <p>Off-market listings and confidential transactions handled with the privacy our clientele expects.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21h18M5 21V9l7-5 7 5v12" stroke-linejoin="round"/><path d="M9 21v-6h6v6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Local mastery</h3>
+            <p>Two decades on the ground across the UAE and KSA, with relationships no algorithm can replicate.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 17l6-6 4 4 8-8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 7v5h-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Investment intelligence</h3>
+            <p>Data-driven yield analysis and exit strategies designed to protect and grow generational wealth.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>One dedicated advisor</h3>
+            <p>A single point of contact who manages every detail from first viewing to final handover.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPANY OVERVIEW ============ -->
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div class="about__media reveal">
+          <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1100&q=80" alt="Dubai skyline at golden hour with Burj Khalifa" loading="lazy" />
+          <div class="about__badge">
+            <span class="about__badge-num">18</span>
+            <span class="about__badge-txt">years defining luxury living in the Gulf</span>
+          </div>
+        </div>
+        <div class="about__text">
+          <p class="eyebrow reveal">The House of AURÉLIA</p>
+          <h2 class="section__title reveal">Built on trust,<br />measured in legacy</h2>
+          <p class="reveal">Founded in Dubai in 2007, AURÉLIA began as a private advisory to a handful of family offices seeking a more considered way to acquire property. Today we remain deliberately boutique — a house where relationships outlast transactions.</p>
+          <p class="reveal">Our advisors have closed some of the region's most significant private residential deals, always guided by a single principle: represent the client, never the listing.</p>
+
+          <ul class="about__points reveal">
+            <li><strong>DIFC-registered</strong> advisory &amp; brokerage</li>
+            <li><strong>RERA-certified</strong> agents across every mandate</li>
+            <li><strong>Global network</strong> spanning London, Geneva &amp; Singapore</li>
+          </ul>
+
+          <a href="#contact" class="btn btn--gold reveal">Arrange an introduction</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">Premium Services</p>
+          <h2 class="section__title reveal">Complete stewardship of<br />your property journey</h2>
+        </header>
+
+        <div class="services__grid">
+          <article class="service reveal">
+            <span class="service__num">01</span>
+            <h3>Private Acquisition</h3>
+            <p>Access to on- and off-market residences, expert valuation and negotiation led entirely on your behalf.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">02</span>
+            <h3>Investment Advisory</h3>
+            <p>Portfolio structuring, yield modelling and market timing informed by proprietary regional data.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">03</span>
+            <h3>Property Management</h3>
+            <p>Discreet, white-glove management of your assets — leasing, maintenance and reporting handled end to end.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">04</span>
+            <h3>Golden Visa &amp; Relocation</h3>
+            <p>Full concierge support for residency, banking and settling into life in the Emirates and Saudi Arabia.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">05</span>
+            <h3>Interior &amp; Design</h3>
+            <p>Turnkey collaboration with award-winning studios to deliver homes ready to be lived in from day one.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__num">06</span>
+            <h3>Sales &amp; Disposal</h3>
+            <p>Confidential marketing to a qualified global buyer network, achieving premium outcomes without exposure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INVESTMENT ============ -->
+    <section class="section invest" id="invest">
+      <div class="invest__bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1546412414-e1885259563a?auto=format&fit=crop&w=2000&q=80" alt="" loading="lazy" />
+        <div class="invest__scrim"></div>
+      </div>
+      <div class="container invest__inner">
+        <div class="invest__text">
+          <p class="eyebrow eyebrow--light reveal">Investment Opportunities</p>
+          <h2 class="section__title section__title--light reveal">Returns worthy of<br />the world's fastest-growing markets</h2>
+          <p class="invest__lead reveal">The Gulf offers what few global markets can: zero property tax, strong rental yields and sustained capital appreciation. We help you enter with conviction.</p>
+
+          <div class="invest__stats">
+            <div class="invest-stat reveal">
+              <span class="counter" data-target="8.4" data-suffix="%">0</span>
+              <p>Average gross rental yield, prime Dubai</p>
+            </div>
+            <div class="invest-stat reveal">
+              <span class="counter" data-target="0" data-suffix="%">0</span>
+              <p>Annual property &amp; capital gains tax</p>
+            </div>
+            <div class="invest-stat reveal">
+              <span class="counter" data-target="124" data-suffix="%">0</span>
+              <p>Prime price growth over the last cycle</p>
+            </div>
+            <div class="invest-stat reveal">
+              <span class="counter" data-target="10" data-suffix="yr">0</span>
+              <p>Golden Visa with qualifying investment</p>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn--gold btn--lg reveal">Request an investment briefing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow reveal">Client Voices</p>
+          <h2 class="section__title reveal">Relationships that speak<br />for themselves</h2>
+        </header>
+
+        <div class="testi__grid">
+          <figure class="testi reveal">
+            <div class="testi__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“AURÉLIA found us an off-market villa on the Palm that was never publicly listed. The entire process was seamless, private and genuinely enjoyable.”</blockquote>
+            <figcaption>
+              <span class="testi__avatar">HK</span>
+              <span><strong>Hassan K.</strong><em>Family Office Principal, Riyadh</em></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testi reveal">
+            <div class="testi__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Their investment briefing changed how we think about the region. Two years on, our Dubai portfolio has outperformed every other holding we own.”</blockquote>
+            <figcaption>
+              <span class="testi__avatar">EL</span>
+              <span><strong>Elena L.</strong><em>Private Investor, Geneva</em></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testi reveal">
+            <div class="testi__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Discreet, precise and always a step ahead. It feels less like working with an agency and more like having a trusted partner in the city.”</blockquote>
+            <figcaption>
+              <span class="testi__avatar">RA</span>
+              <span><strong>Rashid A.</strong><em>Developer, Abu Dhabi</em></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <div class="faq__intro">
+          <p class="eyebrow reveal">Frequently Asked</p>
+          <h2 class="section__title reveal">Answers, before<br />you ask</h2>
+          <p class="section__intro reveal">Still curious? Our advisors are happy to walk you through anything in a private consultation.</p>
+          <a href="#contact" class="btn btn--dark reveal">Talk to an advisor</a>
+        </div>
+
+        <div class="faq__list reveal">
+          <details class="faq-item" open>
+            <summary>Can foreigners buy property in Dubai and Saudi Arabia?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__body"><p>Yes. Foreign nationals can purchase freehold property in designated areas across Dubai and Abu Dhabi, and recent reforms have opened significant opportunities in Saudi Arabia. We guide you through eligibility and ownership structures for each market.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What is the minimum investment for a Golden Visa?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__body"><p>A property investment of AED 2 million qualifies for the UAE's 10-year Golden Visa. We handle the full application alongside your acquisition so both progress in parallel.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you charge buyers a fee?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__body"><p>Our advisory fees are transparent and agreed upfront. For most private acquisitions we are remunerated in line with standard market practice, always disclosed before any engagement begins.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can you help me manage a property remotely?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__body"><p>Absolutely. Our property management division looks after leasing, maintenance, tenant relations and financial reporting so your asset performs while you are anywhere in the world.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How do off-market listings work?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__body"><p>Many of the finest residences never appear on public portals. Through our network of owners and developers we introduce qualified clients to these homes privately, before they reach the wider market.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__text">
+          <p class="eyebrow reveal">Begin the Conversation</p>
+          <h2 class="section__title reveal">Let's find your<br />next address</h2>
+          <p class="reveal">Share a few details and one of our senior advisors will be in touch within one business day to arrange a private consultation — in person, or wherever you are in the world.</p>
+
+          <ul class="contact__info reveal">
+            <li>
+              <span class="contact__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              Level 42, Gate Village, DIFC, Dubai, UAE
+            </li>
+            <li>
+              <span class="contact__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.4-1.2a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>
+              </span>
+              +971 4 000 0000
+            </li>
+            <li>
+              <span class="contact__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M4 6l8 6 8-6"/></svg>
+              </span>
+              advisory@aurelia-estates.com
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your name" />
+            <span class="field__error" data-for="name"></span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com" />
+              <span class="field__error" data-for="email"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+971 ..." />
+            </div>
+          </div>
+          <div class="field">
+            <label for="interest">I'm interested in</label>
+            <select id="interest" name="interest">
+              <option value="buying">Buying a residence</option>
+              <option value="investing">Investment opportunities</option>
+              <option value="selling">Selling my property</option>
+              <option value="management">Property management</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold btn--lg btn--block">Request my private consultation</button>
+          <p class="form__note">Your enquiry is confidential. We never share your details.</p>
+          <p class="form__success" id="formSuccess" role="status" hidden>Thank you — your request has been received. An advisor will contact you within one business day.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true">A</span>
+          <span class="brand__text">AURÉLIA<span class="brand__sub">PRIVATE REAL ESTATE</span></span>
+        </a>
+        <p>A boutique luxury real estate house representing discerning clients across the Gulf and beyond.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 014 0v4"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Explore">
+        <h4>Explore</h4>
+        <a href="#properties">Properties</a>
+        <a href="#invest">Investment</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Company">
+        <h4>Company</h4>
+        <a href="#why">Why AURÉLIA</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="tel:+97140000000">+971 4 000 0000</a>
+        <a href="mailto:advisory@aurelia-estates.com">advisory@aurelia-estates.com</a>
+        <span>Level 42, Gate Village<br />DIFC, Dubai, UAE</span>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <p>© <span id="year">2026</span> AURÉLIA Private Real Estate. All rights reserved.</p>
+        <p>RERA ORN 00000 · DIFC Registered</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
